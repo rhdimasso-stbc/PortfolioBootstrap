@@ -1,16 +1,52 @@
+:root {
+  --body-bg: #dbe9ee;
+  --body-color: #21343d;
+  --navbar-bg: #f8fbfc;
+  --navbar-color: #21343d;
+  --header-bg: #4f6d7a;
+  --header-color: #c0d6df;
+  --card-bg: #ffffff;
+  --btn-bg: #4f6d7a;
+  --btn-color: #c0d6df;
+  --footer-bg: #4f6d7a;
+  --footer-color: #c0d6df;
+}
+
+[data-bs-theme="dark"] {
+  --body-bg: #121a20;
+  --body-color: #f5f8fa;
+  --navbar-bg: #1d2930;
+  --navbar-color: #f5f8fa;
+  --header-bg: #26343d;
+  --header-color: #e8f0f3;
+  --card-bg: #1f2a31;
+  --btn-bg: #6f8792;
+  --btn-color: #f5f8fa;
+  --footer-bg: #172129;
+  --footer-color: #f5f8fa;
+}
+
 body {
-  background-color: #dbe9ee;
+  background-color: var(--body-bg);
+  color: var(--body-color);
 }
 
 header {
-  color: #c0d6df;
-  background: #4f6d7a;
+  color: var(--header-color);
+  background: var(--header-bg);
 }
 
 .navbar {
   position: sticky;
   top: 0;
   z-index: 1000;
+  background-color: var(--navbar-bg) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .nav-link,
+.navbar .navbar-toggler {
+  color: var(--navbar-color);
 }
 
 .foto {
@@ -24,6 +60,8 @@ header {
 
 .card {
   text-align: center;
+  background-color: var(--card-bg);
+  color: var(--body-color);
 }
 
 .card-body {
@@ -59,8 +97,8 @@ section {
 }
 
 .btn {
-  background-color: #4f6d7a;
-  color: #c0d6df;
+  background-color: var(--btn-bg);
+  color: var(--btn-color);
   border: none;
   padding: 10px 20px;
   border-radius: 5px;
@@ -68,8 +106,8 @@ section {
 }
 
 footer{
-  background-color: #4f6d7a;
-  color: #c0d6df;
+  background-color: var(--footer-bg);
+  color: var(--footer-color);
   padding: 20px 0;
 }
 
