@@ -55,7 +55,8 @@
                         <img src="imgs/flores.jpe" class="card-img-top img-fluid proyecto" alt="Proyecto 1">
                         <div class="card-body">
                             <h5 class="card-title">Proyecto 1</h5>
-                            <a href="https://rhdimasso-stbc.github.io/WebFormsTP/" class="btn btn-primary">FitPulse -
+                            <a href="https://rhdimasso-stbc.github.io/WebFormsTP/" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-primary">FitPulse -
                                 Web Forms</a>
                         </div>
                     </div>
@@ -66,7 +67,8 @@
                         <img src="imgs/estatua.jpe" class="card-img-top img-fluid proyecto" alt="Proyecto 2">
                         <div class="card-body">
                             <h5 class="card-title">Proyecto 2</h5>
-                            <a href="https://rhdimasso-stbc.github.io/LandingPageCSS/" class="btn btn-primary">Landing
+                            <a href="https://rhdimasso-stbc.github.io/LandingPageCSS/" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-primary">Landing
                                 Page
                                 CSS</a>
                         </div>
@@ -78,7 +80,8 @@
                         <img src="imgs/tetera.jpe" class="card-img-top img-fluid proyecto" alt="Proyecto 3">
                         <div class="card-body">
                             <h5 class="card-title">Proyecto 3</h5>
-                            <a href="https://rhdimasso-stbc.github.io/U5Flexbox/" class="btn btn-primary">Ecommerce -
+                            <a href="https://rhdimasso-stbc.github.io/U5Flexbox/" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-primary">Ecommerce -
                                 Flexbox</a>
                         </div>
                     </div>
@@ -157,6 +160,13 @@
         themeToggle.addEventListener('click', () => {
             const nextTheme = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
             applyTheme(nextTheme);
+        });
+
+        document.querySelectorAll('#portfolio .card a').forEach((link) => {
+            link.addEventListener('click', (event) => {
+                event.preventDefault();
+                window.open(link.href, '_blank', 'noopener,noreferrer');
+            });
         });
     </script>
 </body>
